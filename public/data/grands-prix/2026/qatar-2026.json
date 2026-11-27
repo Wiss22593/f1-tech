@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "fia-published-dataset-v1",
+  "grandPrix": {
+    "id": "qatar-2026",
+    "season": 2026,
+    "name": "Qatar Grand Prix",
+    "country": "Doha",
+    "circuit": "Lusail International Circuit",
+    "startDate": "2026-11-27",
+    "endDate": "2026-11-29",
+    "status": "scheduled"
+  },
+  "season": 2026,
+  "teams": [
+    "audi"
+  ],
+  "updates": [
+    {
+      "id": "qatar-2026-doc-12-audi-front-corner-1",
+      "season": 2026,
+      "grandPrixId": "qatar-2026",
+      "teamId": "audi",
+      "componentId": null,
+      "visualizable": false,
+      "componentName": "Front Corner",
+      "primaryReason": "Performance – Flow Conditioning",
+      "geometricDifference": "Updated front brake duct deflector",
+      "briefDescription": "The revised front brake duct lower deflector improves the flow field quality delivered to the rest of the car throughout the car envelope.",
+      "category": "Performance – Flow Conditioning",
+      "source": "FIA",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+      "sourceDocument": "Doc 12 - Car Presentation Submissions",
+      "sourceText": "Front Corner | Performance – Flow Conditioning | Updated front brake duct deflector | The revised front brake duct lower deflector improves the flow field quality delivered to the rest of the car throughout the car envelope.",
+      "sourcePage": 10,
+      "sourceTeamHeading": "Audi Revolut F1 Team",
+      "sourceHeadingPage": 10,
+      "sourceRowNumber": 1,
+      "sourceLanguage": "en",
+      "translations": {
+        "es": {
+          "sourceKey": "[\"259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b\",\"Front Corner\",\"Performance – Flow Conditioning\",\"Updated front brake duct deflector\",\"The revised front brake duct lower deflector improves the flow field quality delivered to the rest of the car throughout the car envelope.\",\"Front Corner | Performance – Flow Conditioning | Updated front brake duct deflector | The revised front brake duct lower deflector improves the flow field quality delivered to the rest of the car throughout the car envelope.\"]",
+          "method": "automatic",
+          "reviewStatus": "unreviewed",
+          "policyVersion": "fia-es-auto-v1",
+          "provider": {
+            "engine": "transformers.js",
+            "engineVersion": "3.8.1",
+            "model": "Xenova/opus-mt-en-es",
+            "revision": "4b002a4c7edd54a7ced58877258b87f7efd3f892",
+            "dtype": "q8",
+            "glossaryVersion": "fia-aero-es-v2",
+            "sourceLanguage": "en",
+            "targetLanguage": "es"
+          },
+          "fieldMethods": {
+            "componentName": "reviewed_phrase",
+            "primaryReason": "reviewed_phrase",
+            "geometricDifference": "machine",
+            "briefDescription": "machine"
+          },
+          "componentName": "Conjunto delantero",
+          "primaryReason": "Rendimiento - Acondicionamiento del flujo",
+          "geometricDifference": "Deflector actualizado conducto de freno delantero",
+          "briefDescription": "El deflector inferior revisado conducto de freno delantero mejora la calidad del campo de flujo entregado al resto del coche en todo el sobre del coche."
+        }
+      },
+      "description": "The revised front brake duct lower deflector improves the flow field quality delivered to the rest of the car throughout the car envelope.",
+      "area": null,
+      "objective": null,
+      "magnitude": null,
+      "technicalState": "SUBMITTED",
+      "validationState": "published",
+      "publishedAt": "2026-11-27T12:08:45.481Z",
+      "contentHash": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+      "parserConfidence": "deterministic_table",
+      "parserVersion": "fia-table-v4"
+    }
+  ],
+  "sourceDocument": {
+    "id": "qatar-2026-doc-12",
+    "title": "Doc 12 - Car Presentation Submissions",
+    "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+    "documentId": "12",
+    "documentHash": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+    "retrievedAt": "2026-11-27T12:08:41.726Z"
+  },
+  "retrievedAt": "2026-11-27T12:08:41.726Z",
+  "publishedAt": "2026-11-27T12:08:45.481Z",
+  "parserVersion": "fia-table-v4",
+  "validation": {
+    "recordsReceived": 1,
+    "recordsPublished": 1,
+    "manualReview": 0
+  }
+}
