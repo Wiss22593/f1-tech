@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "fia-published-dataset-v1",
+  "grandPrix": {
+    "id": "abu-dhabi-2026",
+    "season": 2026,
+    "name": "Abu Dhabi Grand Prix",
+    "country": "Yas Island",
+    "circuit": "Yas Marina Circuit",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-06",
+    "status": "scheduled"
+  },
+  "season": 2026,
+  "teams": [
+    "mercedes",
+    "red-bull-racing",
+    "audi"
+  ],
+  "updates": [
+    {
+      "id": "abu-dhabi-2026-doc-14-mercedes-rear-wing-1",
+      "season": 2026,
+      "grandPrixId": "abu-dhabi-2026",
+      "teamId": "mercedes",
+      "componentId": "rear-wing",
+      "visualizable": true,
+      "componentName": "Rear Wing",
+      "primaryReason": "Performance - Local Load",
+      "geometricDifference": "Reprofiled endplate, and flap tip winglets removed.",
+      "briefDescription": "Reprofiled endplate and removal of the tip winglets allows an inverted flap under SM – this results in an increased drag and downforce delta going from CM to SM.",
+      "category": "Performance - Local Load",
+      "source": "FIA",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
+      "sourceDocument": "Doc 14 - Car Presentation Submissions",
+      "sourceText": "Rear Wing | Performance - Local Load | Reprofiled endplate, and flap tip winglets removed. | Reprofiled endplate and removal of the tip winglets allows an inverted flap under SM – this results in an increased drag and downforce delta going from CM to SM.",
+      "sourcePage": 3,
+      "sourceTeamHeading": "Mercedes-AMG PETRONAS F1 Team",
+      "sourceHeadingPage": 3,
+      "sourceRowNumber": 1,
+      "sourceLanguage": "en",
+      "translations": {
+        "es": {
+          "sourceKey": "[\"032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc\",\"Rear Wing\",\"Performance - Local Load\",\"Reprofiled endplate, and flap tip winglets removed.\",\"Reprofiled endplate and removal of the tip winglets allows an inverted flap under SM – this results in an increased drag and downforce delta going from CM to SM.\",\"Rear Wing | Performance - Local Load | Reprofiled endplate, and flap tip winglets removed. | Reprofiled endplate and removal of the tip winglets allows an inverted flap under SM – this results in an increased drag and downforce delta going from CM to SM.\"]",
+          "method": "automatic",
+          "reviewStatus": "unreviewed",
+          "policyVersion": "fia-es-auto-v1",
+          "provider": {
+            "engine": "transformers.js",
+            "engineVersion": "3.8.1",
+            "model": "Xenova/opus-mt-en-es",
+            "revision": "4b002a4c7edd54a7ced58877258b87f7efd3f892",
+            "dtype": "q8",
+            "glossaryVersion": "fia-aero-es-v2",
+            "sourceLanguage": "en",
+            "targetLanguage": "es"
+          },
+          "fieldMethods": {
+            "componentName": "reviewed_phrase",
+            "primaryReason": "reviewed_phrase",
+            "geometricDifference": "machine",
+            "briefDescription": "machine"
+          },
+          "componentName": "Alerón trasero",
+          "primaryReason": "Rendimiento - Carga aerodinámica local",
+          "geometricDifference": "Reprofiled placa lateral, y flap aletas de punta removidas.",
+          "briefDescription": "Reperfilado placa lateral y la eliminación de las alas de punta permite un invertido flap bajo SM – esto resulta en un aumento de arrastre y fuerza de descenso delta va de CM a SM."
+        }
+      },
+      "description": "Reprofiled endplate and removal of the tip winglets allows an inverted flap under SM – this results in an increased drag and downforce delta going from CM to SM.",
+      "area": null,
+      "objective": null,
+      "magnitude": null,
+      "technicalState": "SUBMITTED",
+      "validationState": "published",
+      "publishedAt": "2026-12-04T13:37:52.055Z",
+      "contentHash": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+      "parserConfidence": "deterministic_table",
+      "parserVersion": "fia-table-v4"
+    },
+    {
+      "id": "abu-dhabi-2026-doc-14-red-bull-racing-front-wing-1",
+      "season": 2026,
+      "grandPrixId": "abu-dhabi-2026",
+      "teamId": "red-bull-racing",
+      "componentId": "front-wing",
+      "visualizable": true,
+      "componentName": "Front Wing Endplate",
+      "primaryReason": "Performance - Local Load",
+      "geometricDifference": "Raised Front Wing Endplate Dive-plane",
+      "briefDescription": "Taking the result from Las Vegas, a further iteration of dive-plane position higher up the endplate will be tested trying to improve flow stability of the front wing outboard region as well as surfaces downstream.",
+      "category": "Performance - Local Load",
+      "source": "FIA",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
+      "sourceDocument": "Doc 14 - Car Presentation Submissions",
+      "sourceText": "Front Wing Endplate | Performance - Local Load | Raised Front Wing Endplate Dive-plane | Taking the result from Las Vegas, a further iteration of dive-plane position higher up the endplate will be tested trying to improve flow stability of the front wing outboard region as well as surfaces downstream.",
+      "sourcePage": 5,
+      "sourceTeamHeading": "Oracle Red Bull Racing",
+      "sourceHeadingPage": 5,
+      "sourceRowNumber": 1,
+      "sourceLanguage": "en",
+      "translations": {
+        "es": {
+          "sourceKey": "[\"032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc\",\"Front Wing Endplate\",\"Performance - Local Load\",\"Raised Front Wing Endplate Dive-plane\",\"Taking the result from Las Vegas, a further iteration of dive-plane position higher up the endplate will be tested trying to improve flow stability of the front wing outboard region as well as surfaces downstream.\",\"Front Wing Endplate | Performance - Local Load | Raised Front Wing Endplate Dive-plane | Taking the result from Las Vegas, a further iteration of dive-plane position higher up the endplate will be tested trying to improve flow stability of the front wing outboard region as well as surfaces downstream.\"]",
+          "method": "automatic",
+          "reviewStatus": "unreviewed",
+          "policyVersion": "fia-es-auto-v1",
+          "provider": {
+            "engine": "transformers.js",
+            "engineVersion": "3.8.1",
+            "model": "Xenova/opus-mt-en-es",
+            "revision": "4b002a4c7edd54a7ced58877258b87f7efd3f892",
+            "dtype": "q8",
+            "glossaryVersion": "fia-aero-es-v2",
+            "sourceLanguage": "en",
+            "targetLanguage": "es"
+          },
+          "fieldMethods": {
+            "componentName": "reviewed_phrase",
+            "primaryReason": "reviewed_phrase",
+            "geometricDifference": "machine",
+            "briefDescription": "machine"
+          },
+          "componentName": "Placa lateral del alerón delantero",
+          "primaryReason": "Rendimiento - Carga aerodinámica local",
+          "geometricDifference": "Plano de buceo con elevación placa lateral del alerón delantero",
+          "briefDescription": "Tomando el resultado de Las Vegas, una iteración más de la posición del avión de buceo más arriba placa lateral se probará tratando de mejorar la estabilidad del flujo de la región fueraborda alerón delantero, así como las superficies aguas abajo."
+        }
+      },
+      "description": "Taking the result from Las Vegas, a further iteration of dive-plane position higher up the endplate will be tested trying to improve flow stability of the front wing outboard region as well as surfaces downstream.",
+      "area": null,
+      "objective": null,
+      "magnitude": null,
+      "technicalState": "SUBMITTED",
+      "validationState": "published",
+      "publishedAt": "2026-12-04T13:37:52.055Z",
+      "contentHash": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+      "parserConfidence": "deterministic_table",
+      "parserVersion": "fia-table-v4"
+    },
+    {
+      "id": "abu-dhabi-2026-doc-14-audi-front-corner-1",
+      "season": 2026,
+      "grandPrixId": "abu-dhabi-2026",
+      "teamId": "audi",
+      "componentId": null,
+      "visualizable": false,
+      "componentName": "Front Corner",
+      "primaryReason": "Performance – Flow Conditioning",
+      "geometricDifference": "Updated front brake duct deflector",
+      "briefDescription": "The revised front brake duct lower deflector is an evolution of the geometry introduced last event and goes one more step in the direction of better flow for the rest of the car.",
+      "category": "Performance – Flow Conditioning",
+      "source": "FIA",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
+      "sourceDocument": "Doc 14 - Car Presentation Submissions",
+      "sourceText": "Front Corner | Performance – Flow Conditioning | Updated front brake duct deflector | The revised front brake duct lower deflector is an evolution of the geometry introduced last event and goes one more step in the direction of better flow for the rest of the car.",
+      "sourcePage": 12,
+      "sourceTeamHeading": "Audi Revolut F1 Team",
+      "sourceHeadingPage": 12,
+      "sourceRowNumber": 1,
+      "sourceLanguage": "en",
+      "translations": {
+        "es": {
+          "sourceKey": "[\"032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc\",\"Front Corner\",\"Performance – Flow Conditioning\",\"Updated front brake duct deflector\",\"The revised front brake duct lower deflector is an evolution of the geometry introduced last event and goes one more step in the direction of better flow for the rest of the car.\",\"Front Corner | Performance – Flow Conditioning | Updated front brake duct deflector | The revised front brake duct lower deflector is an evolution of the geometry introduced last event and goes one more step in the direction of better flow for the rest of the car.\"]",
+          "method": "automatic",
+          "reviewStatus": "unreviewed",
+          "policyVersion": "fia-es-auto-v1",
+          "provider": {
+            "engine": "transformers.js",
+            "engineVersion": "3.8.1",
+            "model": "Xenova/opus-mt-en-es",
+            "revision": "4b002a4c7edd54a7ced58877258b87f7efd3f892",
+            "dtype": "q8",
+            "glossaryVersion": "fia-aero-es-v2",
+            "sourceLanguage": "en",
+            "targetLanguage": "es"
+          },
+          "fieldMethods": {
+            "componentName": "reviewed_phrase",
+            "primaryReason": "reviewed_phrase",
+            "geometricDifference": "machine",
+            "briefDescription": "machine"
+          },
+          "componentName": "Conjunto delantero",
+          "primaryReason": "Rendimiento - Acondicionamiento del flujo",
+          "geometricDifference": "Deflector actualizado conducto de freno delantero",
+          "briefDescription": "El deflector inferior revisado conducto de freno delantero es una evolución de la geometría introducido último evento y va un paso más en la dirección de mejor flujo para el resto del coche."
+        }
+      },
+      "description": "The revised front brake duct lower deflector is an evolution of the geometry introduced last event and goes one more step in the direction of better flow for the rest of the car.",
+      "area": null,
+      "objective": null,
+      "magnitude": null,
+      "technicalState": "SUBMITTED",
+      "validationState": "published",
+      "publishedAt": "2026-12-04T13:37:52.055Z",
+      "contentHash": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+      "parserConfidence": "deterministic_table",
+      "parserVersion": "fia-table-v4"
+    }
+  ],
+  "sourceDocument": {
+    "id": "abu-dhabi-2026-doc-14",
+    "title": "Doc 14 - Car Presentation Submissions",
+    "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
+    "documentId": "14",
+    "documentHash": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
+    "retrievedAt": "2026-12-04T13:37:47.643Z"
+  },
+  "retrievedAt": "2026-12-04T13:37:47.643Z",
+  "publishedAt": "2026-12-04T13:37:52.055Z",
+  "parserVersion": "fia-table-v4",
+  "validation": {
+    "recordsReceived": 3,
+    "recordsPublished": 3,
+    "manualReview": 0
+  }
+}
